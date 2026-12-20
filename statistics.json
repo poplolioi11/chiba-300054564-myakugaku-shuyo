@@ -2,8 +2,9 @@
   "frames": 72,
   "layout_regions": 1950,
   "units": 1326,
-  "marked_groups": 19,
+  "marked_groups": 47,
   "printed_frames": 0,
-  "gap_signs": 1,
-  "annotation_rows": 196
+  "gap_signs": 0,
+  "annotation_rows": 47,
+  "decisions": 1821
 }
