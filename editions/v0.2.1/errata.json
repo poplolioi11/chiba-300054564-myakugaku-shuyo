@@ -1,0 +1,152 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25465224",
+  "concept_doi": "10.5281/zenodo.25465219",
+  "base_archive_sha256": "d07a9090ba4985c1bcef87a910e2cb6611e342900b0da04582d5d71df47dad6f",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 20,
+      "unit": "020R10",
+      "start": 7,
+      "end": 8,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "cfe168e4f6b8e7133aa0b125771cfb484988488e0d8984ea65eeeca1eee0bce9",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00019.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        2562,
+        979,
+        2732,
+        2806
+      ],
+      "bbox_image_sha256": "cfe168e4f6b8e7133aa0b125771cfb484988488e0d8984ea65eeeca1eee0bce9"
+    },
+    {
+      "id": "C002",
+      "frame": 20,
+      "unit": "020R10",
+      "start": 41,
+      "end": 42,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "cfe168e4f6b8e7133aa0b125771cfb484988488e0d8984ea65eeeca1eee0bce9",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00019.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        2562,
+        979,
+        2732,
+        2806
+      ],
+      "bbox_image_sha256": "cfe168e4f6b8e7133aa0b125771cfb484988488e0d8984ea65eeeca1eee0bce9"
+    },
+    {
+      "id": "C003",
+      "frame": 39,
+      "unit": "039R01",
+      "start": 6,
+      "end": 7,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "287ce367054b492ac1982992fd3f3ba69fa8646f809903846474650d2c85dce1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00038.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3689,
+        984,
+        3851,
+        2136
+      ],
+      "bbox_image_sha256": "287ce367054b492ac1982992fd3f3ba69fa8646f809903846474650d2c85dce1"
+    },
+    {
+      "id": "C004",
+      "frame": 46,
+      "unit": "046L10",
+      "start": 24,
+      "end": 25,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "d07577ea95c9ca78f029ed56bde3f1c60bc5fb961697e630f6a680a54e64e73e",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00045.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        906,
+        1012,
+        1073,
+        2808
+      ],
+      "bbox_image_sha256": "d07577ea95c9ca78f029ed56bde3f1c60bc5fb961697e630f6a680a54e64e73e"
+    },
+    {
+      "id": "C005",
+      "frame": 10,
+      "unit": "010L09",
+      "start": 24,
+      "end": 25,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "1fe9c55bdb191b94b0544b5991ac361f242b1dd37d6da46bc4549267cdd31a86",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00009.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        984,
+        984,
+        1148,
+        2812
+      ],
+      "bbox_image_sha256": "1fe9c55bdb191b94b0544b5991ac361f242b1dd37d6da46bc4549267cdd31a86"
+    },
+    {
+      "id": "C006",
+      "frame": 10,
+      "unit": "010L09",
+      "start": 35,
+      "end": 36,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "1fe9c55bdb191b94b0544b5991ac361f242b1dd37d6da46bc4549267cdd31a86",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00009.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        984,
+        984,
+        1148,
+        2812
+      ],
+      "bbox_image_sha256": "1fe9c55bdb191b94b0544b5991ac361f242b1dd37d6da46bc4549267cdd31a86"
+    },
+    {
+      "id": "C007",
+      "frame": 32,
+      "unit": "032R02",
+      "start": 18,
+      "end": 19,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "21c1fab8fe68d267b976aee5cf24b11d7983b504adfa0ffc92542ceb175a4fdd",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054564/v4/CBUL/CBUL-10159/CBUL-10159-00031.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3591,
+        980,
+        3755,
+        2816
+      ],
+      "bbox_image_sha256": "21c1fab8fe68d267b976aee5cf24b11d7983b504adfa0ffc92542ceb175a4fdd"
+    }
+  ]
+}
